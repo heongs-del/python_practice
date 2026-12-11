@@ -1,3 +1,9 @@
-weather_config.json
+/__pycache__/
+
+*.webp
+*.png
+*.xlsx
+*.csv
+
 news_config.json
-__pycache__/
+weather_config.json
